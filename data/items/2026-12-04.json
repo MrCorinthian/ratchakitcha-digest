@@ -1,6 +1,6 @@
 {
   "publication_date": "2026-12-04",
-  "updated_at": "2026-12-04T21:01:53+00:00",
+  "updated_at": "2026-12-08T11:03:33+00:00",
   "items": [
     {
       "doc_id": "140898",
@@ -2018,6 +2018,22 @@
       "page": "118",
       "book": "",
       "url": "https://ratchakitcha.soc.go.th/documents/140668.pdf",
+      "category": "ล้มละลาย/พิทักษ์ทรัพย์",
+      "category_slug": "bankruptcy",
+      "importance": 12,
+      "provinces": [],
+      "source": "xlsx"
+    },
+    {
+      "doc_id": "140801",
+      "title": "ประกาศเจ้าพนักงานพิทักษ์ทรัพย์ เรื่อง คำสั่งพิทักษ์ทรัพย์เด็ดขาด [คดีหมายเลขแดงที่ ล.10466/2569 นางสาวณิชากมล อานิสงค์ ลูกหนี้]",
+      "date": "2026-12-04",
+      "volume": "143",
+      "part": "290",
+      "section": "ง พิเศษ",
+      "page": "119",
+      "book": "",
+      "url": "https://ratchakitcha.soc.go.th/documents/140801.pdf",
       "category": "ล้มละลาย/พิทักษ์ทรัพย์",
       "category_slug": "bankruptcy",
       "importance": 12,
